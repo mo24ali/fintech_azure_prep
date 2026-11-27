@@ -1,0 +1,2 @@
+"Activity name","Activity status","Error","Activity type","Run start","Duration","Integration runtime","User properties","Destination","Source","Activity run ID","Log"
+"Copy_qan","Succeeded","","Copy","11/24/2026, 5:13:04 PM","19s","AutoResolveIntegrationRuntime (North Europe)","{""Source"":""energy/incoming/pjme-hourly.csv"",""Destination"":""energy/raw/2026/11/24/pjme-hourly.csv/pjme-hourly.csv""}","","","824a9526-d6ab-4237-a742-429e84df63c8",""
